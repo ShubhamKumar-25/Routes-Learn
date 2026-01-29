@@ -1,0 +1,162 @@
+[
+    {
+        "id": 1,
+        "first_name": "Rohan",
+        "last_name": "Gupta",
+        "email": "rohan.gupta@xyz.com",
+        "gender": "Male",
+        "job_title": "Sales Representative"
+    },
+    {
+        "id": 2,
+        "first_name": "Priya",
+        "last_name": "Sharma",
+        "email": "priya.sharma@xyz.com",
+        "gender": "Female",
+        "job_title": "Software Engineer"
+    },
+    {
+        "id": 3,
+        "first_name": "Amit",
+        "last_name": "Verma",
+        "email": "amit.verma@xyz.com",
+        "gender": "Male",
+        "job_title": "Data Analyst"
+    },
+    {
+        "id": 4,
+        "first_name": "Sneha",
+        "last_name": "Patel",
+        "email": "sneha.patel@xyz.com",
+        "gender": "Female",
+        "job_title": "HR Manager"
+    },
+    {
+        "id": 5,
+        "first_name": "Arjun",
+        "last_name": "Mehta",
+        "email": "arjun.mehta@xyz.com",
+        "gender": "Male",
+        "job_title": "Marketing Executive"
+    },
+    {
+        "id": 6,
+        "first_name": "Neha",
+        "last_name": "Reddy",
+        "email": "neha.reddy@xyz.com",
+        "gender": "Female",
+        "job_title": "UI/UX Designer"
+    },
+    {
+        "id": 7,
+        "first_name": "Karan",
+        "last_name": "Singh",
+        "email": "karan.singh@xyz.com",
+        "gender": "Male",
+        "job_title": "Project Manager"
+    },
+    {
+        "id": 8,
+        "first_name": "Anjali",
+        "last_name": "Nair",
+        "email": "anjali.nair@xyz.com",
+        "gender": "Female",
+        "job_title": "Content Writer"
+    },
+    {
+        "id": 9,
+        "first_name": "Rahul",
+        "last_name": "Joshi",
+        "email": "rahul.joshi@xyz.com",
+        "gender": "Male",
+        "job_title": "Business Analyst"
+    },
+    {
+        "id": 10,
+        "first_name": "Meera",
+        "last_name": "Iyer",
+        "email": "meera.iyer@xyz.com",
+        "gender": "Female",
+        "job_title": "Financial Consultant"
+    },
+    {
+        "id": 11,
+        "first_name": "Vikas",
+        "last_name": "Chopra",
+        "email": "vikas.chopra@xyz.com",
+        "gender": "Male",
+        "job_title": "Operations Manager"
+    },
+    {
+        "id": 12,
+        "first_name": "Pooja",
+        "last_name": "Bansal",
+        "email": "pooja.bansal@xyz.com",
+        "gender": "Female",
+        "job_title": "Recruitment Specialist"
+    },
+    {
+        "id": 13,
+        "first_name": "Siddharth",
+        "last_name": "Kapoor",
+        "email": "siddharth.kapoor@xyz.com",
+        "gender": "Male",
+        "job_title": "Network Engineer"
+    },
+    {
+        "id": 14,
+        "first_name": "Divya",
+        "last_name": "Mishra",
+        "email": "divya.mishra@xyz.com",
+        "gender": "Female",
+        "job_title": "Research Associate"
+    },
+    {
+        "id": 15,
+        "first_name": "Manish",
+        "last_name": "Rastogi",
+        "email": "manish.rastogi@xyz.com",
+        "gender": "Male",
+        "job_title": "Database Administrator"
+    },
+    {
+        "id": 16,
+        "first_name": "Shreya",
+        "last_name": "Kulkarni",
+        "email": "shreya.kulkarni@xyz.com",
+        "gender": "Female",
+        "job_title": "Graphic Designer"
+    },
+    {
+        "id": 17,
+        "first_name": "Nikhil",
+        "last_name": "Deshmukh",
+        "email": "nikhil.deshmukh@xyz.com",
+        "gender": "Male",
+        "job_title": "System Architect"
+    },
+    {
+        "id": 18,
+        "first_name": "Ritika",
+        "last_name": "Malhotra",
+        "email": "ritika.malhotra@xyz.com",
+        "gender": "Female",
+        "job_title": "Product Manager"
+    },
+    {
+        "id": 19,
+        "first_name": "Suresh",
+        "last_name": "Pillai",
+        "email": "suresh.pillai@xyz.com",
+        "gender": "Male",
+        "job_title": "Quality Assurance Engineer"
+    },
+    {
+        "id": 20,
+        "first_name": "Kavya",
+        "last_name": "Rao",
+        "email": "kavya.rao@xyz.com",
+        "gender": "Female",
+        "job_title": "Customer Support Specialist"
+    }
+]
